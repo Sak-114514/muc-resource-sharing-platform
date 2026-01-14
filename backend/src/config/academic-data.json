@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-01-14",
+    "description": "学院、专业、通识课程配置文件"
+  },
+  "generalCourses": [
+    {
+      "code": "MATH101",
+      "name": "高等数学",
+      "description": "本科生必修基础课程",
+      "credits": 4,
+      "categories": ["课件", "试题", "笔记", "习题解答"]
+    },
+    {
+      "code": "ENG101",
+      "name": "大学英语",
+      "description": "大学英语必修课程",
+      "credits": 4,
+      "categories": ["课件", "试题", "笔记", "听力材料"]
+    },
+    {
+      "code": "PHYS101",
+      "name": "大学物理",
+      "description": "理科必修基础课程",
+      "credits": 4,
+      "categories": ["课件", "试题", "笔记", "实验指导"]
+    },
+    {
+      "code": "HIST101",
+      "name": "中国近代史纲要",
+      "description": "思想政治理论课",
+      "credits": 2,
+      "categories": ["课件", "试题", "笔记"]
+    },
+    {
+      "code": "PE101",
+      "name": "体育",
+      "description": "体育必修课程",
+      "credits": 1,
+      "categories": ["课件", "考试标准"]
+    },
+    {
+      "code": "AI101",
+      "name": "人工智能素养",
+      "description": "人工智能基础素养课程",
+      "credits": 2,
+      "categories": ["课件", "试题", "笔记", "实验指导"]
+    },
+    {
+      "code": "SIT101",
+      "name": "形势与政策",
+      "description": "形势与政策教育课程",
+      "credits": 2,
+      "categories": ["课件", "试题", "笔记", "案例分析"]
+    }
+  ],
+  "colleges": [
+    {
+      "code": "CNCOMM",
+      "name": "中华民族共同体学院",
+      "description": "中华民族共同体学院",
+      "majors": []
+    },
+    {
+      "code": "ETHNO",
+      "name": "民族学与社会学学院",
+      "description": "民族学与社会学学院",
+      "majors": []
+    },
+    {
+      "code": "MINLANG",
+      "name": "中国少数民族语言文学学院",
+      "description": "中国少数民族语言文学学院（隶属中国语言文学学部）",
+      "majors": []
+    },
+    {
+      "code": "CHINESE",
+      "name": "文学院",
+      "description": "文学院（隶属中国语言文学学部）",
+      "majors": []
+    },
+    {
+      "code": "HISTORY",
+      "name": "历史文化学院",
+      "description": "历史文化学院",
+      "majors": []
+    },
+    {
+      "code": "PHILO",
+      "name": "哲学与宗教学学院",
+      "description": "哲学与宗教学学院",
+      "majors": []
+    },
+    {
+      "code": "JOURNAL",
+      "name": "新闻与传播学院",
+      "description": "新闻与传播学院",
+      "majors": []
+    },
+    {
+      "code": "FLANG",
+      "name": "外国语学院",
+      "description": "外国语学院",
+      "majors": []
+    },
+    {
+      "code": "MARX",
+      "name": "马克思主义学院",
+      "description": "马克思主义学院",
+      "majors": []
+    },
+    {
+      "code": "ECON",
+      "name": "经济学院",
+      "description": "经济学院",
+      "majors": [
+        {
+          "code": "MARPOL",
+          "name": "马克思主义政治经济学",
+          "description": "马克思主义政治经济学专业"
+        },
+        {
+          "code": "DIGIECON",
+          "name": "数字经济",
+          "description": "数字经济专业"
+        },
+        {
+          "code": "ECONOMICS",
+          "name": "经济学",
+          "description": "经济学专业"
+        },
+        {
+          "code": "INTTRADE",
+          "name": "国际经济与贸易",
+          "description": "国际经济与贸易专业"
+        },
+        {
+          "code": "FISCPOL",
+          "name": "财政学",
+          "description": "财政学专业"
+        },
+        {
+          "code": "FINANCE",
+          "name": "金融学",
+          "description": "金融学专业"
+        }
+      ]
+    },
+    {
+      "code": "MGMT",
+      "name": "管理学院",
+      "description": "管理学院",
+      "majors": [
+        {
+          "code": "ACCOUNTING",
+          "name": "会计学",
+          "description": "会计学专业"
+        }
+      ]
+    },
+    {
+      "code": "LAW",
+      "name": "法学院",
+      "description": "法学院",
+      "majors": []
+    },
+    {
+      "code": "LIFE",
+      "name": "生命与环境科学学院",
+      "description": "生命与环境科学学院",
+      "majors": []
+    },
+    {
+      "code": "PHARM",
+      "name": "药学院",
+      "description": "药学院",
+      "majors": []
+    },
+    {
+      "code": "SCIENCE",
+      "name": "理学院",
+      "description": "理学院",
+      "majors": []
+    },
+    {
+      "code": "INFOENG",
+      "name": "信息工程学院",
+      "description": "信息工程学院",
+      "majors": []
+    },
+    {
+      "code": "MUSIC",
+      "name": "音乐学院",
+      "description": "音乐学院",
+      "majors": []
+    },
+    {
+      "code": "DANCE",
+      "name": "舞蹈学院",
+      "description": "舞蹈学院",
+      "majors": []
+    },
+    {
+      "code": "ART",
+      "name": "美术学院",
+      "description": "美术学院",
+      "majors": []
+    },
+    {
+      "code": "PE",
+      "name": "体育学院",
+      "description": "体育学院",
+      "majors": []
+    },
+    {
+      "code": "EDU",
+      "name": "教育学院",
+      "description": "教育学院",
+      "majors": []
+    },
+    {
+      "code": "INTLEDU",
+      "name": "国际教育学院",
+      "description": "国际教育学院",
+      "majors": []
+    },
+    {
+      "code": "PREP",
+      "name": "预科教育学院",
+      "description": "预科教育学院",
+      "majors": []
+    },
+    {
+      "code": "TIBET",
+      "name": "藏学研究院",
+      "description": "藏学研究院",
+      "majors": []
+    }
+  ],
+  "resourceCategories": [
+    {
+      "name": "课件",
+      "description": "教学课件、PPT等"
+    },
+    {
+      "name": "试题",
+      "description": "历年试卷、模拟题"
+    },
+    {
+      "name": "笔记",
+      "description": "课堂笔记、复习笔记"
+    },
+    {
+      "name": "实验报告",
+      "description": "实验课程报告"
+    },
+    {
+      "name": "代码",
+      "description": "程序代码"
+    },
+    {
+      "name": "项目",
+      "description": "课程项目、作业"
+    },
+    {
+      "name": "习题解答",
+      "description": "课后习题解答"
+    },
+    {
+      "name": "案例分析",
+      "description": "案例资料"
+    },
+    {
+      "name": "其他",
+      "description": "其他类型资料"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(curl:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr \":3000\")",
+      "Bash(taskkill:*)",
+      "Bash(node:*)",
+      "Bash(timeout:*)",
+      "Bash(test:*)",
+      "Bash(npm run dev)",
+      "Bash(ping:*)",
+      "Bash(cat:*)",
+      "Bash(npm run init-db:*)",
+      "Bash(findstr:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run sync-academics:*)",
+      "Bash(del:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
