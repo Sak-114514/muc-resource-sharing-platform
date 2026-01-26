@@ -1,0 +1,38 @@
+# 依赖目录
+node_modules
+npm-debug.log
+
+# 构建产物
+dist
+dist-ssr
+*.local
+
+# 环境配置
+.env.local
+.env.*.local
+
+# 日志文件
+logs
+*.log
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 配置
+.vscode
+.idea
+*.swp
+*.swo
+
+# 测试文件
+coverage
+.nyc_output
+
+# Git
+.git
+.gitignore
+
+# 文档
+*.md
+!README.md
