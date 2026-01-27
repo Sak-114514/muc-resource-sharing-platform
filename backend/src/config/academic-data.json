@@ -244,6 +244,10 @@
       "description": "教学课件、PPT等"
     },
     {
+      "name": "教材",
+      "description": "课程教材、参考书目"
+    },
+    {
       "name": "试题",
       "description": "历年试卷、模拟题"
     },
